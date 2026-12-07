@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1210: Ember Archimedes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="forge-shell">
+    <header class="forge-topbar">
+      <div class="brand">
+        <span class="badge">G1210</span>
+        <h1>Ember Archimedes</h1>
+        <span class="subtitle">Cinder-Hearth Rotate-Driven Logic</span>
+      </div>
+      <nav class="level-bar" id="level-bar" aria-label="Level Select"></nav>
+      <div class="quick-actions">
+        <button id="btn-restart" class="forge-btn" title="Instant Restart (R)">↻ Restart [R]</button>
+        <button id="btn-mute" class="forge-btn" title="Toggle Audio (M)">🔊 Sound [M]</button>
+      </div>
+    </header>
+
+    <section class="canvas-stage">
+      <canvas id="gameCanvas" width="1120" height="680" tabindex="0"></canvas>
+    </section>
+
+    <footer class="controls-strip">
+      <span><strong>Move:</strong> WASD / Arrows</span>
+      <span><strong>Climb:</strong> W / S on Ladders</span>
+      <span><strong>Rotate Pump:</strong> E / Space / Left-Click (Q / Right-Click CCW)</span>
+      <span><strong>Release Parcel:</strong> F</span>
+      <span><strong>Restart:</strong> R</span>
+    </footer>
+  </main>
+
+  <script src="src/audio.js"></script>
+  <script src="src/levels.js"></script>
+  <script src="src/renderer.js"></script>
+  <script src="src/game.js"></script>
+</body>
+</html>
